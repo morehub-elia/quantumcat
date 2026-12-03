@@ -32,8 +32,16 @@ a:focus-visible, button:focus-visible { outline: 3px solid #27c9eb !important; o
 .how__item-header h3 span { color: var(--qc-cyan); }
 .tokenomics__item--3 .tokenomics__item-value img { width: 24%; max-width: 3.5rem; left: .25rem; top: 50%; }
 .tokenomics__item--3 .tokenomics__item-value h3 { font-size: clamp(1.2rem, 3.45vw, 2.65rem); }
-.tokenomics__ca-value { text-transform: none; }
+.tokenomics__ca-value {
+  text-transform: none;
+  font-size: clamp(.68rem, 1.45vw, .95rem);
+  letter-spacing: 0;
+  overflow-x: auto;
+  text-overflow: clip;
+  user-select: all;
+}
 .tokenomics__ca-value::before { content: "CA"; margin-right: .55em; font-size: .8em; color: #55457b; }
+.tokenomics__ca-button { color: #16142c; cursor: pointer; }
 .tokenomics__ca-button:disabled { cursor: default; }
 
 /* The observatory terrace opens onto the cavern behind the gallery and token. */

@@ -75,7 +75,7 @@
 									</svg>
 								</a>
 							</div>
-							<a class="header__button" href="https://dexscreener.com/" target="_blank" rel="noopener noreferrer">Buy Now</a>
+							<a class="header__button" href="https://pump.fun/coin/3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump" target="_blank" rel="noopener noreferrer">Buy Now</a>
 						</div>
 					</div>
 				</div>
@@ -103,7 +103,7 @@
 							</div>
 						</div>
 						<div class="hero__actions">
-							<a class="hero__button" href="https://dexscreener.com/" target="_blank" rel="noopener noreferrer">Buy Now</a>
+							<a class="hero__button" href="https://pump.fun/coin/3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump" target="_blank" rel="noopener noreferrer">Buy Now</a>
 							<div class="hero__social">
 								<a aria-label="Telegram" class="hero__social-item" href="https://t.me/" rel="noopener noreferrer" target="_blank" title="Telegram">
 									<svg aria-hidden="true" fill="none" height="36" viewBox="0 0 42 36" width="42" xmlns="http://www.w3.org/2000/svg">
@@ -209,7 +209,7 @@
 										<img alt="" class="icon-3" src="assets/img/quantum/template/how/dedust.png">
 									</div>
 									<div class="how__item-body">
-										<p>After launch, use the official contract address listed here to find $QC on pump.fun.</p>
+										<p>Open the official <a href="https://pump.fun/coin/3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump" target="_blank" rel="noopener noreferrer">pump.fun</a> page and match the contract address before you swap.</p>
 									</div>
 								</div>
 								<div class="how__item">
@@ -268,11 +268,11 @@
 									</div>
 								</div>
 								<div aria-label="Contract address" class="tokenomics__ca" role="group">
-									<div class="tokenomics__ca-value" id="tokenValue">comingsoon</div>
-									<button aria-label="Contract address coming soon" class="tokenomics__ca-button" disabled title="Contract address coming soon" type="button">
-										<svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24">
-											<circle cx="12" cy="12" r="9"></circle>
-											<path d="M12 7v5l3 2"></path>
+									<div class="tokenomics__ca-value" id="tokenValue">3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump</div>
+									<button aria-label="Copy contract address" class="tokenomics__ca-button" title="Copy contract address" type="button">
+										<svg aria-hidden="true" fill="none" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+											<path d="M6.5 6.216V3.906C6.50013 3.53306 6.64838 3.17544 6.91213 2.91178C7.17589 2.64812 7.53356 2.5 7.9065 2.5H20.0935C20.4665 2.5 20.8243 2.64818 21.088 2.91195C21.3518 3.17572 21.5 3.53347 21.5 3.9065V16.094C21.4999 16.4669 21.3517 16.8244 21.088 17.088C20.8244 17.3517 20.4669 17.4999 20.094 17.5H17.758" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+											<path d="M16.094 6.5H3.9055C3.53265 6.50027 3.17515 6.64857 2.9116 6.91231C2.64805 7.17605 2.5 7.53365 2.5 7.9065V20.0935C2.5 20.4665 2.64818 20.8243 2.91195 21.088C3.17572 21.3518 3.53347 21.5 3.9065 21.5H16.094C16.4669 21.4999 16.8244 21.3517 17.088 21.088C17.3517 20.8244 17.4999 20.4669 17.5 20.094V7.9055C17.4997 7.53273 17.3515 7.17532 17.0879 6.91178C16.8242 6.64824 16.4668 6.50013 16.094 6.5Z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
 										</svg>
 									</button>
 								</div>
@@ -307,7 +307,7 @@
 							</div>
 						</div>
 						<div class="join__body-actions">
-							<a class="join__body-button" href="https://dexscreener.com/" target="_blank" rel="noopener noreferrer">Buy Now</a>
+							<a class="join__body-button" href="https://pump.fun/coin/3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump" target="_blank" rel="noopener noreferrer">Buy Now</a>
 							<div class="join__body-social">
 								<a aria-label="Telegram" class="join__body-social-item" href="https://t.me/" rel="noopener noreferrer" target="_blank" title="Telegram">
 									<svg aria-hidden="true" fill="none" height="25" viewBox="0 0 31 25" width="31" xmlns="http://www.w3.org/2000/svg">
@@ -331,5 +331,20 @@
 			</footer>
 		</div>
 		<div aria-hidden="true" id="snow"></div>
+		<script>
+			const copyButton = document.querySelector(".tokenomics__ca-button");
+			const contractAddress = document.getElementById("tokenValue");
+			copyButton?.addEventListener("click", async () => {
+				const value = contractAddress?.textContent?.trim();
+				if (!value) return;
+				try {
+					await navigator.clipboard.writeText(value);
+					copyButton.title = "Copied";
+					copyButton.setAttribute("aria-label", "Contract address copied");
+				} catch {
+					copyButton.title = "Select the contract address to copy it";
+				}
+			});
+		</script>
 	</body>
 </html>
