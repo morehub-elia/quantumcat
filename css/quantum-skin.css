@@ -180,6 +180,13 @@ a:focus-visible, button:focus-visible { outline: 3px solid #27c9eb !important; o
   .meme-gallery__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .meme-gallery__grid li:first-child { grid-area: auto / span 2; }
 }
+/* Cat artwork sits 3.74% right of its canvas; the glow sits 1.03% left of its own. */
+.hero__images { transform: none; }
+.hero__images-fox img { transform: translateX(-3.74%); }
+.hero__images-light {
+  left: 52.78%;
+  transform-origin: 48.97% 54.58%;
+}
 .footer { background: #101024; }
 .menu-open-bg { background: #070c255e; }
 .snowflake { color: #e0dcff; filter: drop-shadow(0 0 3px #705bcb); }
